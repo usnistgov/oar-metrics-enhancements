@@ -250,7 +250,9 @@ The intern's performance will be assessed based on:
 This plan provides a structured framework for the 11-week internship. The specific tasks and timelines may be adjusted based on the intern's progress, project requirements, and mentor guidance. Good luck!
 
 ========================================================
-Python Fundamentals Courses:
+
+
+**Python Fundamentals Courses:**
 
 To help you get started, here are some resources to learn Python. Feel free to pick the course that you like the most:
 
@@ -268,6 +270,3 @@ Interactive Python Tutorial
 An interactive platform where you can learn Python by doing exercises directly in your browser.
 These courses will provide you with a solid foundation in Python.
 
-If you have any questions, please feel free to ask away without hesitation.
-
-Looking forward to working with you and seeing the great work you'll accomplish.
