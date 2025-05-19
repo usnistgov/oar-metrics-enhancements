@@ -5,8 +5,11 @@
 - Start Date: May 19 2025
 - End Date: July 2025
 
-**Project Goal:** To learn fundamental technologies (Python, Docker), understand the current (Public data repository)PDR system architecture, and contribute to the existing web application by developing Python scripts for data acquisition and creating a new Angular page to visualize the results obtained via a REST API. This data is PDR usage metrics and page will summarize the metrics properly.
-Another metrics can be added is citation metrics and this will enhance the existing PDR metrics system.
+**Project Goal:**
+Enhance the current Public Data Repository (PDR) metrics reporting by creating additional summary page. This page will highlight the data download per collection, total unique users per month, monthly total download etc. Another important feature we would like to add is to have a citation metrics displayed on the metrics pages.
+
+Expections from intern:
+To learn fundamental technologies (Python, Docker), understand the current (Public data repository)PDR system architecture, explore REST Web API interfaces and contribute to the existing web application. If the basic requirements are accomplished well in time, we would like to explore some GPU usgae and allowed AI tools and techniques to improve the system.
 
 **Key Technologies:** Python, Docker, REST APIs, Angular.
 
