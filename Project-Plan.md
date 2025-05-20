@@ -261,25 +261,5 @@ The intern's performance will be assessed based on:
 * Meeting deadlines and taking initiative.
 This plan provides a structured framework for the 11-week internship. The specific tasks and timelines may be adjusted based on the intern's progress, project requirements, and mentor guidance. Good luck!
 
-========================================================
-
-
-**Python Fundamentals Courses:**
-
-To help you get started, here are some resources to learn Python. Feel free to pick the course that you like the most:
-
-Python for Everybody (Coursera)
-
-Python for Everybody
-This course will provide you with a solid foundation in Python.
-Python Tutorial for Beginners (YouTube)
-
-Python Tutorial for Beginners
-A comprehensive YouTube tutorial to get you up to speed quickly.
-Interactive Python Tutorial (LearnPython.org)
-
-Interactive Python Tutorial
-An interactive platform where you can learn Python by doing exercises directly in your browser.
-These courses will provide you with a solid foundation in Python.
 
 
