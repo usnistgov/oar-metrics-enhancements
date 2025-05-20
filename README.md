@@ -9,7 +9,7 @@
 Enhance the current Public Data Repository (PDR) metrics reporting by creating additional summary page. This page will highlight the data download per collection, total unique users per month, monthly total download etc. Another important feature we would like to add is to have a citation metrics displayed on the metrics pages.
 
 Expections from intern:
-To learn fundamental technologies (Python, Docker), understand the current (Public data repository)PDR system architecture, explore REST Web API interfaces and contribute to the existing web application. If the basic requirements are accomplished well in time, we would like to explore some GPU usgae and allowed AI tools and techniques to improve the system.
+To learn fundamental technologies (Python, Angular, REST API), get familiar to use systems like Docker, understand the current (Public data repository)PDR system usage, explore REST Web API interfaces and contribute to the existing web application. If the basic requirements are accomplished well in time, we would like to explore some GPU usgae and allowed AI tools and techniques to improve the system.
 
 **Key Technologies:** Python, Docker, REST APIs, Angular.
 
@@ -26,7 +26,8 @@ To learn fundamental technologies (Python, Docker), understand the current (Publ
 
 **Activities:**
  * Onboarding meetings and introductions.
- * Install Python and a suitable IDE (e.g., VS Code, PyCharm).
+ * Install all the required software Python, Angular, Java, Docker, Git
+ * Install a suitable IDE (e.g., VS Code, PyCharm).
  * Work through introductory Python tutorials and exercises.
  * Learn basic Git commands (clone, add, commit, push, pull).
  * Create a GitHub account and repository.
@@ -37,91 +38,34 @@ To learn fundamental technologies (Python, Docker), understand the current (Publ
   * Familiarity with Git and GitHub basics.
 
 
-### Week 2: Python Intermediate and Introduction to Docker (Focus: Expanding Python Skills & Docker Basics)
+### Week 2: Angular, Python basics, apps and Introduction to Docker (Focus: Expanding Python Skills & Angular Basics)
 
 **Goals:**
 * Learn about Python functions, modules, and packages.
+* Learn basics of angular
+* Learn how to use REST API
 * Understand object-oriented programming (OOP) concepts in Python.
 * Introduction to Docker concepts: containers, images, Dockerfile.
 * Learn basic Docker commands (run, ps, images, build).
-
+  
   
 **Activities:**
 
 * Work through intermediate Python tutorials and exercises.
-* Explore Python standard libraries and external packages (e.g., requests).
+* Work through the angular application, how to run, update etc
 * Read introductory Docker documentation.
 * Install Docker Desktop and run a simple container.
 * Build a basic Docker image using a Dockerfile.
 
 **Deliverables:**
 
-* Understanding of Python functions, modules, and OOP.
+* Basic understanding of Angular applications
+* Basic Understanding of Python functions, modules, and OOP.
 * Basic proficiency in using Docker commands.
 * A simple custom Docker image.
 
   
-### Week 3: Understanding the Current System Architecture (Focus: System Familiarization)
-
-**Goals:**
-
-* Gain a high-level understanding of the current system's architecture.
-* Identify key components, data flows, and technologies used.
-* Understand how data is currently processed and stored.
-* Identify the relevant REST APIs for the project.
-
-**Activities:**
-
-* Meetings with team members to discuss system architecture.
-* Review system documentation and diagrams (if available).
-* Explore the existing codebase (if access is granted).
-* Identify and understand the relevant REST API endpoints and their data structures.
-
-**Deliverables:**
-* A diagram or written summary of the current system architecture (at a high level).
-* List of relevant REST API endpoints and their basic functionality.
-
-### Week 4: Python Scripting for API Interaction (Focus: Data Acquisition with Python)
-
-**Goals:**
-
-* Learn how to make HTTP requests using Python (e.g., with the requests library).
-* Understand how to handle API responses (JSON parsing).
-* Write Python scripts to interact with the identified REST APIs.
-* Implement basic error handling in Python scripts.
-
-**Activities:** 
-
-* Learn the requests library in Python.
-* Practice making GET requests to public APIs.
-* Write Python scripts to fetch data from the target REST APIs.
-* Learn how to parse JSON responses using Python.
-* Implement basic error handling (e.g., handling connection errors, invalid responses).
-
-**Deliverables:**
-
-* Python scripts that can successfully retrieve data from the target REST APIs.
-* Code demonstrating JSON parsing and basic error handling.
-
-### Week 5: Data Processing and Preparation with Python (Focus: Data Manipulation)
-
-**Goals:**
-* Learn how to process and manipulate the data retrieved from the APIs using Python.
-* Understand data structures like lists and dictionaries for data organization.
-* Explore data manipulation libraries like Pandas (introduction).
-* Prepare the data in a format suitable for display on the new web page.
-
-**Activities:**
-* Practice data manipulation techniques in Python.
-* Introduction to the Pandas library for data analysis and manipulation.
-* Write Python scripts to transform and clean the API data.
-* Design the data structure required for the new Angular page.
-
-**Deliverables:**
-* Python scripts that process and prepare the API data.
-* Understanding of how to structure the data for the frontend.
-
-### Week 6: Introduction to Angular and Current Frontend Codebase (Focus: Frontend Familiarization)
+### Week 3: Introduction to Angular and Current Frontend Codebase (Focus: Frontend Familiarization)
 
 **Goals:**
 * Understand the basics of Angular framework (components, modules, services, routing).
@@ -141,11 +85,75 @@ To learn fundamental technologies (Python, Docker), understand the current (Publ
 * Basic understanding of Angular concepts.
 * Familiarity with the structure of the current Angular codebase.
 
+### Week 4: Python, Angular  for API Interaction (Focus: Data Acquisition with Python)
+
+**Goals:**
+
+* Learn how to make HTTP requests using Angular
+* Learn how to make HTTP requests using Python (e.g., with the requests library).
+* Understand how to handle API responses (JSON parsing).
+* Write Angular App or Python scripts to interact with the identified REST APIs.
+* Implement basic error handling.
+
+**Activities:** 
+
+* Learn the requests library in Python.
+* Practice making GET requests to public APIs.
+* Write Angular/Python scripts to fetch data from the target REST APIs.
+* Learn how to parse JSON responses using Python.
+* Implement basic error handling (e.g., handling connection errors, invalid responses).
+
+**Deliverables:**
+
+* Simple angular application to retrieve data from the REST Api
+* Python scripts that can successfully retrieve data from the target REST APIs.
+* Code demonstrating JSON parsing and basic error handling.
+
+### Week 5: Data Processing and Preparation with Python (Focus: Data Manipulation)
+
+**Goals:**
+* Learn how to process and manipulate the data retrieved from the APIs .
+* Understand data structures like lists and dictionaries for data organization.
+* Explore different Angular libraries to display data in various formats
+* Explore data manipulation libraries like Pandas (introduction).
+* Prepare the data in a format suitable for display on the new web page.
+
+**Activities:**
+* Practice data manipulation techniques in Python.
+* Introduction to the Pandas library for data analysis and manipulation.
+* Write Python scripts to transform and clean the API data.
+* Design the data structure required for the new Angular page.
+
+**Deliverables:**
+* Python scripts that process and prepare the API data.
+* Understanding of how to structure the data for the frontend.
+
+### Week 6:Understanding the Current PDR System Architecture (Focus: System Familiarization)
+
+**Goals:**
+
+* Gain a high-level understanding of the current system's architecture.
+* Identify key components, data flows, and technologies used.
+* Understand how data is currently processed and stored.
+* Identify the relevant REST APIs for the project.
+
+**Activities:**
+
+* Meetings with team members to discuss system architecture.
+* Review system documentation and diagrams (if available).
+* Explore the existing codebase (if access is granted).
+* Identify and understand the relevant REST API endpoints and their data structures.
+
+**Deliverables:**
+* A diagram or written summary of the current system architecture (at a high level).
+* List of relevant REST API endpoints and their basic functionality.
+
   
 ### Week 7: Developing the New Angular Page - Structure and Basic UI (Focus: Frontend Development - Part 1)
 
 **Goals:**
 * Create a new Angular component for displaying the results.
+* User existing angular project and understand the structure
 * Define the basic structure and layout of the new page using HTML and CSS.
 * Implement basic UI elements to present the data.
 
@@ -156,7 +164,7 @@ To learn fundamental technologies (Python, Docker), understand the current (Publ
 * Explore Angular's template syntax for data binding.
 
 **Deliverables:**
-* A new Angular component with a basic HTML structure and CSS styling.
+* A new Angular component with a basic HTML structure and CSS styling in existing project.
 
 ### Week 8: Integrating the REST API Data into the Angular Page (Focus: Frontend Development - Part 2)
 
