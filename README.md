@@ -6,10 +6,11 @@ Repository contains various sections and information for the student to go throu
 
 Repository is organized in the following way:
 
-1. Overall project plan is listed in the document named Projecy-Plan.md
-2. Resources to read and explore are listed in Resources.md
+1. Overall project plan is listed in the document named Project-Plan.md
+2. Resources to read and explore are listed in Resources.md is under Documentation
 3. Angular directory is created to add any angular projects and practicing angular coding
 4. Python directory is created to add any python projects, practing python coding
+5. Docker directory is created to add some practice docker scripts.
    
 
 
