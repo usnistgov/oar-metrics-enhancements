@@ -1,4 +1,4 @@
-# oar-metrics-enhancements
+# oar-metrics-enhancements Project Plan
 
 - Intern Name: Hagan Yeoh
 - Mentor Name: Deoyani Nandrekar-Heinis
