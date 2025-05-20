@@ -38,11 +38,12 @@ To learn fundamental technologies (Python, Angular, REST API), get familiar to u
   * Familiarity with Git and GitHub basics.
 
 
-### Week 2: Angular, Python basics, apps and Introduction to Docker (Focus: Expanding Python Skills & Angular Basics)
+### Week 2: Angular, Python basics, Git and Introduction to Docker (Focus: Expanding Python Skills & Angular Basics)
 
 **Goals:**
 * Learn about Python functions, modules, and packages.
 * Learn basics of angular
+* Use basic Git commands which you learned in the last week
 * Learn how to use REST API
 * Understand object-oriented programming (OOP) concepts in Python.
 * Introduction to Docker concepts: containers, images, Dockerfile.
