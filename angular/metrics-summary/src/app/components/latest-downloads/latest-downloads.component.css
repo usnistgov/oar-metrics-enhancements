@@ -1,0 +1,22 @@
+.downloads-container {
+    position: relative;
+    display: flex;
+    padding: 1rem;
+    /* border: 1px solid #ccc; */
+    border-radius: 8px;
+    max-width: 900px;
+}
+
+.downloads-container ul {
+    margin-left: 50px;
+    list-style-type: none;
+    padding: 0;
+}
+
+.downloads-container li {
+    margin-bottom: 1rem;
+    background-color: #f9f9f9;
+    color: black;
+    padding: 0.75rem;
+    border-radius: 4px;
+}

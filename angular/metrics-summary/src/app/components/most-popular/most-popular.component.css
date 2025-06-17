@@ -1,0 +1,23 @@
+.popular-container {
+    position: relative;
+    display: flex;
+    padding: 1rem;
+    /* border: 1px solid #ccc; */
+    border-radius: 8px;
+    max-width: 900px;
+}
+
+.popular-container ul {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 60px;
+    margin-left: -400px;
+}
+
+.popular-container li {
+    margin-bottom: 1rem;
+    background-color: #f9f9f9;
+    color: black;
+    padding: 0.75rem;
+    border-radius: 4px;
+}

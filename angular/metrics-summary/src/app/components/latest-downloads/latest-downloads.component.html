@@ -1,0 +1,8 @@
+<div class="downloads-container">
+    <ul>
+        <li *ngFor="let log of recentLogs">
+            <strong>Title:</strong> {{ log.title }}<br />
+            <strong>Last Downloaded:</strong> {{ log.last_time_logged | date: 'full'}}
+        </li>
+    </ul>
+</div>

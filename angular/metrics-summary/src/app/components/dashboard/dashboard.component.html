@@ -1,0 +1,41 @@
+<!-- Title with border -->
+<div class="title-box">
+    <h1>Test Data!</h1>
+</div>
+
+<!-- Container for the top left and right boxes -->
+<div class="top-row">
+    <!-- left box -->
+    <div class="box">
+        <h2>Monthly Data</h2>
+        <app-monthly-graph></app-monthly-graph>
+    </div>
+
+    <!-- middle box -->
+    <div class="box">
+        <h2>Most Popular Datasets</h2>
+        <app-most-popular></app-most-popular>
+    </div>
+
+    <!-- right box -->
+    <div class="box">
+        <h2>Most Popular Categories</h2>
+    </div>
+</div>
+
+<!-- Container for the bottom left and right boxes -->
+<div class="bottom-row">
+    <!-- left box -->
+    <div class="box">
+        <h2 class="latest-download">Latest Download</h2>
+        <app-current-date></app-current-date>
+        <div style="clear:both;"></div>
+        <app-latest-downloads></app-latest-downloads>
+    </div>
+
+    <!-- right box -->
+    <div class="box">
+        <h2>Daily Data</h2>
+        <app-daily-graph></app-daily-graph>
+    </div>
+</div>

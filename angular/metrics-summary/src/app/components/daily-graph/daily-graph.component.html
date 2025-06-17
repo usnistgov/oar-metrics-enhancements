@@ -1,0 +1,16 @@
+<div class="filter-container">
+  <label for="monthInput">Enter Month (e.g., April or 4):</label>
+  <input 
+    type="text" 
+    id="monthInput" 
+    [(ngModel)]="selectedMonthInput" 
+    (keyup.enter)="applyFilter()"
+    placeholder="Month name or number"
+  />
+  <button style="border-radius: 10px; border-color: darkcyan; background-color: darkcyan; color: white" (click)="applyFilter()">Search</button>
+  <button style="border-radius: 10px;" (click)="resetFilter()">Reset</button>
+</div>
+
+<div class="chart-container">
+  <canvas id="MyChart2"></canvas>
+</div>
