@@ -1,39 +1,44 @@
+/* Style for title box */
 .title-box {
     border: 2px solid black;
-    padding: 10px;
+    padding: 10px; /* space between content and border */
     text-align: center;
-    margin-bottom: 20px;
+    margin-bottom: 20px; /* space below the box */
     background-color: black;
     color: white;
 }
 
+/* Style for top row */
 .top-row {
     color: white;
-    display: flex;
-    justify-content: space-between;
-    gap: 20px;
+    display: flex; /* flexbox layout for direct children, allowing arrangement in a row */
+    justify-content: space-between; /* distributes space evenly between items */
+    gap: 20px; /* gap between items */
     margin-bottom: 20px;
 }
 
+/* Style for individual boxes within the containers */
 .box {
     background-color: darkslategray;
-    flex: 1;
+    flex: 1; /* allows box to grow and shrink, taking up equal available space */
     border: 2px solid #ccc;
     padding: 15px;
-    box-sizing: border-box;
+    box-sizing: border-box; /* ensure padding and border are included in elements total width and height */
 }
 
+/* Style for the bottom row of content */
 .bottom-row {
     color: white;
     display: flex;
-    justify-content: space-between;
-    gap: 20px;
-    padding: 15px;
+    justify-content: space-between; /* distribute space evenly between items */
+    gap: 20px; /* add gap between flex items */
+    padding: 15px; /* space between content and border of this row */
     margin-bottom: 20px;
 }
 
+/* Style for the "Latest download" section */
 .latest-download {
-    text-align: left;
-    float: left;
-    position: relative;
+    text-align: left; /* align text to the left */
+    float: left; /* float element to left, allow other content to wrap around it (be on same line) */
+    position: relative; /* sets positioning context for children */
 }

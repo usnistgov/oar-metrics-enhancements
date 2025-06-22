@@ -1,0 +1,26 @@
+/* Styles for the container holding filter inputs and buttons. */
+.filter-container {
+  display: flex;       /* Uses flexbox for layout. */
+  align-items: center; /* Vertically aligns items. */
+  gap: 8px;            /* Adds spacing between flex items. */
+  margin-bottom: 16px;
+}
+
+/* Styles for the primary action button. */
+.btn-primary {
+  border-radius: 10px;
+  border-color: darkcyan;
+  background-color: darkcyan;
+  color: white;
+}
+
+/* Styles for the search input field. */
+.search-input {
+  width: 250px;
+  font-size: 12px;
+}
+
+/* Styles for the body section of the modal. */
+.modal-body {
+  margin-left: 10px;
+}

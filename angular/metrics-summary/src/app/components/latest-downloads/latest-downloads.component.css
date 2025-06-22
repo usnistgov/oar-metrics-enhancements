@@ -1,22 +1,24 @@
+/* Styles for the main container of the latest downloads list. */
 .downloads-container {
-    position: relative;
-    display: flex;
-    padding: 1rem;
-    /* border: 1px solid #ccc; */
-    border-radius: 8px;
-    max-width: 900px;
+  position: relative; /* Allows for absolute or relative positioning of children. */
+  display: flex;      /* Uses flexbox for layout, useful for aligning content. */
+  padding: 1rem;
+  border-radius: 8px;
+  max-width: 900px;   /* Limits the maximum width of the container. */
 }
 
+/* Styles for the unordered list within the downloads container. */
 .downloads-container ul {
-    margin-left: 50px;
-    list-style-type: none;
-    padding: 0;
+  margin-left: 50px;    /* Adds left margin to the list. */
+  list-style-type: none; /* Removes default bullet points. */
+  padding: 0;           /* Removes default padding. */
 }
 
+/* Styles for individual list items (each download entry). */
 .downloads-container li {
-    margin-bottom: 1rem;
-    background-color: #f9f9f9;
-    color: black;
-    padding: 0.75rem;
-    border-radius: 4px;
+  margin-bottom: 1rem;    /* Adds space between list items. */
+  background-color: #f9f9f9;
+  color: black;
+  padding: 0.75rem;
+  border-radius: 4px;
 }
