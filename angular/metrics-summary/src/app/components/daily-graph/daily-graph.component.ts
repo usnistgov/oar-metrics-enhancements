@@ -82,7 +82,7 @@ export class DailyGraphComponent implements OnInit {
     let monthNumber: number | null = null;
 
     const parsedNumber = parseInt(monthInput, 10);
-    // Checks if input is a valid number (1-12 for month, or 0-11 for Date object month).
+    // Checks if input is a valid number.
     if (!isNaN(parsedNumber)) {
       if (parsedNumber >= 1 && parsedNumber <= 12) {
         monthNumber = parsedNumber - 1; // Adjusts to 0-indexed month.
