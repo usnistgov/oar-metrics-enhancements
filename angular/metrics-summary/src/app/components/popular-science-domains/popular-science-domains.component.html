@@ -1,10 +1,12 @@
 <div class="popular-categories-container">
     <app-categories-popup></app-categories-popup>
+
     <ul *ngIf="mostPopularCategories.length > 0; else noCategories">
         <li *ngFor="let category of mostPopularCategories; let i = index">
-            <strong>{{ i + 1 }}. {{ category.name }}:</strong> {{ category.count }} records
+            <strong>{{ i + 1 }}. {{ category.name }}:</strong> {{ category.count }} Datasets
         </li>
     </ul>
+    
     <ng-template #noCategories>
         <p>No popular categories found or data is loading...</p>
     </ng-template>

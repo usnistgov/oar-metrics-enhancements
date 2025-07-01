@@ -14,7 +14,7 @@
     display: flex; /* flexbox layout for direct children, allowing arrangement in a row */
     justify-content: space-between; /* distributes space evenly between items */
     gap: 20px; /* gap between items */
-    margin-bottom: 20px;
+    height: 600px;
 }
 
 /* Style for individual boxes within the containers */
@@ -24,6 +24,13 @@
     border: 2px solid #ccc;
     padding: 15px;
     box-sizing: border-box; /* ensure padding and border are included in elements total width and height */
+}
+
+.right-box {
+    display: flex;          /* Make it a flex container */
+    flex-direction: column;   /* Stack its children (the new .box elements) vertically */
+    flex: 1;                /* Allows .right-box to grow/shrink horizontally within .bottom-row */
+    gap: 20px;              /* Gap between the two inner .box elements */
 }
 
 /* Style for the bottom row of content */

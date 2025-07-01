@@ -1,10 +1,12 @@
 <div class="popular-container">
     <app-popup></app-popup>
-    <ul>
-        <li *ngFor="let log of mostPopularLog">
-            <strong>Title:</strong> {{ log.title }}<br />
-            <!-- <strong>Filepath:</strong> {{ log.filepath }}<br /> -->
-            <strong>Total Downloads:</strong> {{ (log.record_download) }}
-        </li>
-    </ul>
+    <div class="scrollable">
+        <ul>
+            <li *ngFor="let log of mostPopularLog">
+                <strong>Title:</strong> {{ log.title }}<br />
+                <!-- <strong>Filepath:</strong> {{ log.filepath }}<br /> -->
+                <strong>Number of Downloads:</strong> {{ (log.record_download) }}
+            </li>
+        </ul>
+    </div>
 </div>

@@ -3,17 +3,22 @@
    position: relative; /* Allows for positioning of child elements relative to this container. */
    display: flex;      /* Uses flexbox for layout. */
    padding: 1rem;
-   /* border: 1px solid #ccc; */ /* Commented out border. */
+   /* border: 1px solid #ccc; */
+   height: 500px;
+   flex-direction: column;
    border-radius: 8px;
    max-width: 900px;   /* Limits the maximum width of the container. */
+}
+
+.scrollable {
+   flex-grow: 1;
+   overflow-y: auto;
 }
 
 /* Styles for the unordered list within the popular container. */
 .popular-container ul {
    list-style-type: none; /* Removes default bullet points. */
    padding: 0;            /* Removes default padding. */
-   margin-top: 60px;      /* Adds top margin to shift content down. */
-   margin-left: -400px;   /* Shifts the list significantly to the left. */
 }
 
 /* Styles for individual list items (each popular log entry). */

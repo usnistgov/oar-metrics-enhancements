@@ -6,7 +6,8 @@ import { DashboardComponent } from './components/dashboard/dashboard.component';
   selector: 'app-root',
   imports: [CommonModule, DashboardComponent],
   templateUrl: './app.component.html',
-  styleUrl: './app.component.css'
+  styleUrl: './app.component.css',
+  schemas: []
 })
 
 export class AppComponent {}

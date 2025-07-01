@@ -1,0 +1,110 @@
+/* Styles for the main container */
+.main-container {
+    min-height: 100vh; /* Sets minimum height to full viewport height */
+    background-color: #f3f4f6; /* Light gray background */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centers items horizontally */
+    justify-content: center; /* Centers items vertically */
+    padding: 1rem; /* Default padding for smaller screens */
+    margin-top: -150px;
+}
+
+/* Responsive padding for main container */
+@media (min-width: 640px) { /* Small screens and up */
+    .main-container {
+        padding: 1.5rem;
+    }
+}
+@media (min-width: 768px) { /* Medium screens and up */
+    .main-container {
+        padding: 2rem;
+    }
+}
+
+/* Styles for the main h1 title */
+.title-h1 {
+    font-size: 1.875rem; /* Default font size (30px) */
+    font-weight: 700; /* Bold font weight */
+    color: #1f2937; /* Dark gray text color */
+    margin-bottom: 1.5rem; /* Margin below the title */
+    text-align: center;
+}
+
+/* Responsive font size for h1 title */
+@media (min-width: 640px) { /* Small screens and up */
+    .title-h1 {
+        font-size: 2.25rem; /* Larger font size (36px) */
+    }
+}
+
+/* Styles for general section cards (e.g., dropdown, badge containers) */
+.section-card {
+    width: 100%; /* Full width */
+    max-width: 28rem; /* Maximum width for responsiveness */
+    background-color: #ffffff; /* White background */
+    border-radius: 0.5rem; /* Rounded corners */
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); /* Medium shadow */
+    padding: 1.5rem; /* Internal padding */
+}
+
+/* Specific margin for the dropdown section card */
+.dropdown-section-card {
+    margin-bottom: 2rem; /* Margin below the dropdown section */
+}
+
+/* Styles for labels within sections */
+.label-style {
+    display: block; /* Makes label take full width */
+    font-size: 1.125rem; /* Medium font size (18px) */
+    font-weight: 600; /* Semi-bold font weight */
+    color: #374151; /* Darker gray text color */
+    margin-bottom: 0.75rem; /* Margin below the label */
+}
+
+/* Styles for the select dropdown element */
+.select-style {
+    width: 100%; /* Full width */
+    padding: 0.75rem; /* Internal padding */
+    border: 1px solid #d1d5db; /* Light gray border */
+    border-radius: 0.375rem; /* Slightly rounded corners */
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); /* Small shadow */
+    font-size: 1rem; /* Base font size (16px) */
+    outline: none; /* Removes default browser outline on focus */
+}
+
+/* Focus styles for the select dropdown */
+.select-style:focus {
+    border-color: #3b82f6; /* Blue border on focus */
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.5); /* Blue ring shadow on focus */
+}
+
+/* Styles for the message displayed when no logs are available */
+.no-logs-message {
+    color: #4b5563; /* Medium gray text color */
+    text-align: center;
+    padding-top: 1rem;
+    padding-bottom: 1rem; /* Vertical padding */
+}
+
+/* Styles for h2 titles within sections */
+.title-h2 {
+    font-size: 1.25rem; /* Default font size (20px) */
+    font-weight: 600; /* Semi-bold font weight */
+    color: #1f2937; /* Dark gray text color */
+    margin-bottom: 1rem; /* Margin below the title */
+    text-align: center;
+}
+
+/* Responsive font size for h2 titles */
+@media (min-width: 640px) { /* Small screens and up */
+    .title-h2 {
+        font-size: 1.5rem; /* Larger font size (24px) */
+    }
+}
+
+/* Styles for the container holding the DataCite badge web component */
+.badge-container {
+    display: flex;
+    justify-content: center; /* Centers the badge horizontally */
+}

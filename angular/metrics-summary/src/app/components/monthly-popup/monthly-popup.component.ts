@@ -3,8 +3,9 @@ import { CommonModule } from '@angular/common';
 import { Component, inject, OnInit } from '@angular/core';
 import { Chart, ChartConfiguration, registerables } from 'chart.js';
 import { FormsModule } from '@angular/forms';
+import { environment } from '../../../environments/environment.development';
 
-Chart.register(...registerables); // Registers all necessary Chart.js components for use.
+Chart.register(...registerables); // Registers all necessary Chart.js components (e.g., bar charts, tooltips, legends).
 
 @Component({
   selector: 'app-monthly-popup',
@@ -14,101 +15,104 @@ Chart.register(...registerables); // Registers all necessary Chart.js components
   styleUrl: './monthly-popup.component.css'
 })
 export class MonthlyPopupComponent implements OnInit{
-  httpClient = inject(HttpClient);
-  chart: any; // Holds the Chart.js instance.
+  httpClient = inject(HttpClient); // Injects HttpClient for making API calls.
+  chart: any; // Holds the Chart.js instance for the bar graph.
+  apiURL = environment.apiURLRepo; // API endpoint for fetching repository metrics data.
 
-  rawData: any[] = []; // Stores the raw data fetched from the API.
-  filterMonthYear: string = ''; // Binds to the search input for filtering.
+  rawData: any[] = []; // Stores the raw, unfiltered data fetched from the API.
+  filterMonthYear: string = ''; // Binds to the filter input field to capture user's month/year search.
 
   ngOnInit(): void {
-    this.fetchDataAndCreateChart(); // Fetches data and initializes the chart when the component loads.
+    this.fetchDataAndCreateChart(); // Fetches data and initializes the chart when the component is loaded.
   }
 
-  // Fetches repository usage metrics and then updates the chart.
+  // Fetches repository usage metrics from the API and then updates the chart.
   fetchDataAndCreateChart() {
     this.httpClient
-      .get<any>('https://data.nist.gov/rmm/usagemetrics/repo')
+      .get<any>(this.apiURL) // Make HTTP GET request to the repository metrics API.
       .subscribe((data) => {
-        this.rawData = data?.RepoMetrics || []; // Assigns fetched data, defaulting to an empty array.
+        this.rawData = data?.RepoMetrics || []; // Assigns fetched data to rawData, defaulting to an empty array.
         this.updateChart(this.rawData); // Updates the chart with the initially fetched data.
       });
   }
 
   // Filters the chart data based on user input (month/year) and re-renders the chart.
   applyFilter() {
-    const term = this.filterMonthYear.toLowerCase();
+    const term = this.filterMonthYear.toLowerCase(); // Get the filter term and convert to lowercase for case-insensitive matching.
+    // Filter rawData to include only items where 'month_year' property contains the search term.
     const filteredData = this.rawData.filter((item: any) =>
-      item.month_year?.toLowerCase().includes(term) // Filters items where 'month_year' contains the search term.
+      item.month_year?.toLowerCase().includes(term)
     );
 
-    this.updateChart(filteredData); // Updates the chart with the filtered data.
+    this.updateChart(filteredData); // Updates the chart with the newly filtered data.
   }
 
   // Resets the filter input and displays all original data on the chart.
   resetFilter() {
-    this.filterMonthYear = ''; // Clears the filter input.
+    this.filterMonthYear = ''; // Clears the filter input field.
     this.updateChart(this.rawData); // Resets the chart to show all raw data.
   }
 
   // Configures and renders the Chart.js bar graph using the provided data.
   updateChart(data: any[]) {
-    const labels = data.map(item => item.month_year || 'Unknown'); // Extracts month/year strings for X-axis labels.
-    const values = data.map(item => item.success_download || 0); // Extracts download counts for Y-axis values.
+    const labels = data.map(item => item.month_year || 'Unknown'); // Extracts 'month_year' strings for X-axis labels.
+    const values = data.map(item => (Math.pow(10, -12) * item.total_size) || 0); // Extracts 'total_size' and converts to Terabytes (TB) for Y-axis values.
 
+    // Define the Chart.js configuration for a bar chart.
     const config: ChartConfiguration<'bar'> = {
-        type: 'bar',
+        type: 'bar', // Specifies the chart type as a bar graph.
         data: {
-          labels,
+          labels, // X-axis labels (e.g., "2023-01").
           datasets: [{
-            label: 'Successful Downloads',
-            data: values,
-            backgroundColor: 'rgba(75, 192, 192, 0.6)',
-            borderColor: 'rgba(75, 192, 192, 1)',
-            borderWidth: 1
+            label: 'Total Download Size', // Label for this dataset in the chart legend.
+            data: values, // Data points for the bars (total download size in TB).
+            backgroundColor: 'rgba(75, 192, 192, 0.6)', // Fill color of the bars.
+            borderColor: 'rgba(75, 192, 192, 1)', // Border color of the bars.
+            borderWidth: 1 // Width of the bar borders.
           }]
         },
         options: {
-          responsive: true, // Makes the chart resize with its container.
-          aspectRatio: 2,   // Sets the chart's aspect ratio (width/height).
+          responsive: true, // Makes the chart automatically adjust to its container's size.
+          aspectRatio: 2,   // Sets the chart's aspect ratio (width divided by height).
           scales: {
             x: {
               title: {
                 display: true,
-                text: 'Dates',
-                color: 'black'
+                text: 'Dates', // Title for the X-axis.
+                color: 'black' // Color of the X-axis title.
               },
               ticks: {
-                color: 'black'
+                color: 'black' // Color of the X-axis tick labels.
               }
             },
             y: {
               title: {
                 display: true,
-                text: 'Successful Downloads',
-                color: 'black'
+                text: 'Total Download Size (TB)', // Title for the Y-axis.
+                color: 'black' // Color of the Y-axis title.
               },
               ticks: {
-                color: 'black'
+                color: 'black' // Color of the Y-axis tick labels.
               },
-              beginAtZero: true // Ensures the Y-axis starts from zero.
+              beginAtZero: true // Ensures the Y-axis scale starts at 0.
             },
           },
           plugins: {
             legend: {
               labels: {
-                color: 'black' // Sets the color of legend labels.
+                color: 'black' // Sets the color of the legend labels.
               }
             }
           }
         }
       };
 
-      const canvas = document.getElementById('MyChart3') as HTMLCanvasElement; // Gets the canvas element for rendering the chart.
+      const canvas = document.getElementById('MyChart3') as HTMLCanvasElement; // Get the canvas element by its ID for rendering the chart.
       if (canvas) {
         if (this.chart) {
-          this.chart.destroy(); // Destroys any existing chart instance to prevent memory leaks/overlaps.
+          this.chart.destroy(); // Destroys any existing Chart.js instance to prevent memory leaks and overlaps.
         }
-        this.chart = new Chart(canvas, config); // Creates a new Chart.js instance on the canvas.
+        this.chart = new Chart(canvas, config); // Creates a new Chart.js instance on the canvas with the defined configuration.
       }
   }
 }

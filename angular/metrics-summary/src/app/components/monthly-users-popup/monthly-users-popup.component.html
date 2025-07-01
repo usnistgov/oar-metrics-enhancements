@@ -1,0 +1,42 @@
+<div class="filter-container">
+    <!-- Button to Open the Modal -->
+    <button type="button" class="btn-primary" data-bs-toggle="modal" data-bs-target="#myModal5">
+    Expand
+    </button>
+</div>
+
+<!-- The Modal -->
+<div class="modal" id="myModal5">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <!-- Modal Header -->
+      <div class="modal-header">
+        <h4 class="modal-title">Unique Users per Month</h4>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <!-- Modal body -->
+      <div class="modal-body">
+        <input
+            type="text"
+            [(ngModel)]="filterMonthYear"
+            (keyup.enter)="applyFilter()"
+            placeholder="Search by month or year (e.g., June 2018)"
+            class="search-input"
+        />
+        <button style="margin-left: 10px; border-radius: 10px; border-color: darkcyan; background-color: darkcyan; color: white" (click)="applyFilter()">Search</button>
+        <button style="margin-left: 8px; border-radius: 10px;" (click)="resetFilter()">Reset</button>
+        <div class="chart-container">
+            <canvas id="MyChart7"></canvas>
+        </div>
+      </div>
+
+      <!-- Modal footer -->
+      <div class="modal-footer">
+        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+      </div>
+
+    </div>
+  </div>
+</div>
