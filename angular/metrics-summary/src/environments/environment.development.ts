@@ -1,6 +1,6 @@
 export const environment = {
     production: false,
-    apiURLRepo: 'https://data.nist.gov/rmm/usagemetrics/repo',
-    apiURLUsageRecord: 'https://data.nist.gov/rmm/usagemetrics/records',
-    apiURLRecords: 'https://data.nist.gov/rmm/records'
+    apiURLRepo: 'https://testdata.nist.gov/rmm/usagemetrics/repo',
+    apiURLUsageRecord: 'https://testdata.nist.gov/rmm/usagemetrics/records',
+    apiURLRecords: 'https://testdata.nist.gov/rmm/records'
 };
