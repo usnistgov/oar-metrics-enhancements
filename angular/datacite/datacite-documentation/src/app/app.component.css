@@ -1,0 +1,24 @@
+.title-container {
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.badge-container {
+    display: flex;
+    justify-content: center;
+}
+
+.main-container {
+    text-align: center;
+    font-size: 30px;
+    padding-bottom: 20px;
+}
+
+.center {
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    border: 3px solid green;
+    width: 40%;
+    margin-top: 200px;
+}
