@@ -2,6 +2,12 @@
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.13.
 
+Use
+```bash
+ng serve
+```
+to start the angular server
+
 ## What is Datacite?
 
 DataCite is a non-profit organization that provides Digital Object Identifiers (DOIs) for research data and other scholarly outputs.
