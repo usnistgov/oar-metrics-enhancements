@@ -39,7 +39,7 @@ git branch
 
 ## Running Program
 
-Now that you are in the right branch, move to the metrics-summary folder:
+Now that you are in the right branch, move to the angular folder:
 
 ```bash
 cd angular/metrics-summary
