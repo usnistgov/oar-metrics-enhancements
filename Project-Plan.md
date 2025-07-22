@@ -153,7 +153,7 @@ To learn fundamental technologies (Python, Angular, REST API), get familiar to u
 ### Week 7: Developing the New Angular Page - Structure and Basic UI (Focus: Frontend Development - Part 1)
 
 **Goals:**
-* Create a new Angular component for displaying the results.
+* Create a new Angular component for displaying the results. 
 * User existing angular project and understand the structure
 * Define the basic structure and layout of the new page using HTML and CSS.
 * Implement basic UI elements to present the data.
@@ -166,6 +166,14 @@ To learn fundamental technologies (Python, Angular, REST API), get familiar to u
 
 **Deliverables:**
 * A new Angular component with a basic HTML structure and CSS styling in existing project.
+
+*** New Task Added 
+   - Learn what genAI is
+   - Understand RAG
+   - Learn how RAG works
+   - Use examples to run https://gitlab.nist.gov/gitlab/isg-ai/nist-chat/-/tree/main/rag_execution?ref_type=heads
+   - Use internet examples and then NIST examples
+   - Then think about how PDR data can be used in RAG and how RAG can help PDR getting AI enabled.
 
 ### Week 8: Integrating the REST API Data into the Angular Page (Focus: Frontend Development - Part 2)
 

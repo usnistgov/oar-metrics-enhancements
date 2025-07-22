@@ -1,0 +1,7 @@
+/* Styles for the element that displays the current date and time. */
+.display-date {
+   position: relative; /* Allows precise positioning relative to its normal flow position. */
+   float: right;       /* Floats the element to the right of its container. */
+   text-align: right;  /* Aligns text content within this element to the right. */
+   top: 5px;           /* Moves the element 5 pixels down from its calculated 'relative' position. */
+}

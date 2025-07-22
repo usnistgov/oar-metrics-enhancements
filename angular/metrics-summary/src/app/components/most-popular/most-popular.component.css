@@ -1,0 +1,31 @@
+/* Styles for the main container of the most popular section. */
+.popular-container {
+   position: relative; /* Allows for positioning of child elements relative to this container. */
+   display: flex;      /* Uses flexbox for layout. */
+   padding: 1rem;
+   /* border: 1px solid #ccc; */
+   height: 500px;
+   flex-direction: column;
+   border-radius: 8px;
+   max-width: 900px;   /* Limits the maximum width of the container. */
+}
+
+.scrollable {
+   flex-grow: 1;
+   overflow-y: auto;
+}
+
+/* Styles for the unordered list within the popular container. */
+.popular-container ul {
+   list-style-type: none; /* Removes default bullet points. */
+   padding: 0;            /* Removes default padding. */
+}
+
+/* Styles for individual list items (each popular log entry). */
+.popular-container li {
+   margin-bottom: 1rem;     /* Adds space between list items. */
+   background-color: #f9f9f9;
+   color: black;
+   padding: 0.75rem;
+   border-radius: 4px;
+}

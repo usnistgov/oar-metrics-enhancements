@@ -1,0 +1,51 @@
+<div class="filter-container">
+  <!-- Binds the input value to the 'fetchNumber' property in TypeScript. -->
+  <!-- Triggers the 'applyFilter' method when the Enter key is pressed. -->
+  <input
+      type="number"
+      [(ngModel)]="fetchNumber"       
+      (keyup.enter)="applyFilter()"   
+      placeholder="Enter number of records you want"
+      class="search-input"
+  />
+  <!-- Button to open the Bootstrap modal for displaying popular datasets. -->
+  <button type="button" class="btn-primary" data-bs-toggle="modal" data-bs-target="#myModal2">
+  Display
+  </button>
+  <button style="border-radius: 10px;" (click)="resetFilter()">Reset</button>
+</div>
+
+<!-- The Modal structure -->
+<div class="modal" id="myModal2">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <!-- Header section of the modal. -->
+      <div class="modal-header">
+        <h4 class="modal-title">Most Popular Datasets</h4>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <!-- Body section of the modal, containing the list of popular datasets. -->
+      <div class="modal-body">
+        <ul>
+          <!-- Iterates through 'mostPopularLog' to display each popular dataset's title and downloads. -->
+          <li *ngFor="let log of mostPopularLog">
+              <strong>Title:</strong> {{ log.title }}<br />
+              <!-- <strong>Filepath:</strong> {{ log.filepath }}<br /> -->
+              <strong>Number of Downloads:</strong> {{ (log.record_download) }}
+          </li>
+        </ul>
+        <!-- Displays a message if no datasets are found (e.g., after filtering or on error). -->
+        <div *ngIf="mostPopularLog.length === 0">No datasets found.</div>
+      </div>
+
+      <!-- Footer section of the modal -->
+      <div class="modal-footer">
+        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+

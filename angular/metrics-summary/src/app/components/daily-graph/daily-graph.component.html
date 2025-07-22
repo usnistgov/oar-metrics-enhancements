@@ -1,0 +1,30 @@
+<div class="filter-container">
+  <div>
+    <label for="monthInput">Enter Month (e.g., April or 4):</label><br />
+    <input 
+      type="text" 
+      id="monthInput" 
+      [(ngModel)]="selectedMonthInput" 
+      (keyup.enter)="applyMonthFilter()"
+      placeholder="Month name or number"
+    />
+    <button style="margin-left: 2.5px; border-radius: 10px; border-color: darkcyan; background-color: darkcyan; color: white" (click)="applyMonthFilter()">Search</button>
+    <button style="margin-left: 2px; border-radius: 10px;" (click)="resetMonthFilter()">Reset</button>
+  </div>
+  <div>
+    <label for="yearInput">Enter Year (e.g., 2019):</label><br />
+    <input 
+      type="text" 
+      id="yearInput" 
+      [(ngModel)]="selectedYearInput" 
+      (keyup.enter)="applyYearFilter()"
+      placeholder="Year number"
+    />
+    <button style="margin-left: 2.5px; border-radius: 10px; border-color: darkcyan; background-color: darkcyan; color: white" (click)="applyYearFilter()">Search</button>
+    <button style="margin-left: 2px; border-radius: 10px;" (click)="resetYearFilter()">Reset</button>
+  </div>
+</div>
+
+<div class="chart-container">
+  <canvas id="MyChart2"></canvas>
+</div>

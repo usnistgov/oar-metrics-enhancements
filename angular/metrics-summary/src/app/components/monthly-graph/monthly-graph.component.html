@@ -1,0 +1,22 @@
+<!-- Container for the filter input and buttons. -->
+<div class="filter-container">
+  <!-- Binds the input value to the 'filterMonthYear' property. -->
+  <!-- Triggers 'applyFilter' when the Enter key is pressed. -->
+  <input
+    type="text"
+    [(ngModel)]="filterMonthYear"
+    (keyup.enter)="applyFilter()"
+    placeholder="Search by month or year (e.g., June 2018)"
+    class="search-input"
+  />
+  <!-- Button to apply the filter. -->
+  <button style="border-radius: 10px; border-color: darkcyan; background-color: darkcyan; color: white" (click)="applyFilter()">Search</button>
+  <!-- Button to reset the filter. -->
+  <button style="border-radius: 10px;" (click)="resetFilter()">Reset</button>
+  <!-- Embeds the MonthlyPopupComponent -->
+  <app-monthly-popup></app-monthly-popup>
+</div>
+<!-- Container for the Chart.js canvas element. -->
+<div class="chart-container">
+  <canvas id="MyChart1"></canvas> <!-- The canvas where the monthly bar graph is rendered. -->
+</div>

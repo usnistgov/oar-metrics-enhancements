@@ -1,0 +1,27 @@
+/* Styles for the container holding the filter input and buttons. */
+.filter-container {
+   display: flex;       /* Uses flexbox to arrange items horizontally. */
+   align-items: center; /* Vertically centers items within the container. */
+   gap: 8px;            /* Adds space between the flex items. */
+   margin-bottom: 16px; /* Adds space below the filter container. */
+}
+
+/* Styles for the primary action button. */
+.btn-primary {
+   border-radius: 10px; /* Applies rounded corners. */
+   border-radius: 10px; /* Duplicate, but ensures rounded corners. */
+   border-color: darkcyan;
+   background-color: darkcyan;
+   color: white;
+}
+
+/* Styles for the search input field. */
+.search-input {
+   width: 250px;    /* Sets a fixed width for the input. */
+   font-size: 12px; /* Sets the font size for text within the input. */
+}
+
+/* Styles for the body section of the modal. */
+.modal-body {
+   margin-left: 10px; /* Adds a left margin within the modal body. */
+}

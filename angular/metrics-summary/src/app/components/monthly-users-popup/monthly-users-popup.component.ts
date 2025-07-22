@@ -1,0 +1,117 @@
+import { CommonModule } from '@angular/common';
+import { HttpClient, HttpClientModule } from '@angular/common/http';
+import { Component, inject } from '@angular/core';
+import { FormsModule } from '@angular/forms';
+import { Chart, ChartConfiguration, registerables } from 'chart.js';
+import { environment } from '../../../environments/environment.development';
+
+Chart.register(...registerables); // Registers all necessary Chart.js components (e.g., scales, controllers, elements).
+
+@Component({
+  selector: 'app-monthly-users-popup',
+  imports: [CommonModule, HttpClientModule, FormsModule],
+  templateUrl: './monthly-users-popup.component.html',
+  styleUrl: './monthly-users-popup.component.css'
+})
+export class MonthlyUsersPopupComponent {
+  httpClient = inject(HttpClient); // Injects HttpClient for making API calls.
+  chart: any; // Holds the Chart.js instance for the bar graph.
+  apiURL = environment.apiURLRepo; // API endpoint for fetching repository metrics data.
+
+  rawData: any[] = []; // Stores the raw, unfiltered data fetched from the API.
+  filterMonthYear: string = ''; // Binds to the filter input field to capture user's month/year search.
+
+  ngOnInit(): void {
+    this.fetchDataAndCreateChart(); // Fetches data and initializes the chart when the component is loaded.
+  }
+
+  // Fetches repository usage metrics from the API and then updates the chart.
+  fetchDataAndCreateChart() {
+    this.httpClient
+      .get<any>(this.apiURL) // Make HTTP GET request to the repository metrics API.
+      .subscribe((data) => {
+        this.rawData = data?.RepoMetrics || []; // Assigns fetched data to rawData, defaulting to an empty array.
+        this.updateChart(this.rawData); // Updates the chart with the initially fetched data.
+      });
+  }
+
+  // Filters the chart data based on user input (month/year) and re-renders the chart.
+  applyFilter() {
+    const term = this.filterMonthYear.toLowerCase(); // Get the filter term and convert to lowercase for case-insensitive matching.
+    // Filter rawData to include only items where 'month_year' property contains the search term.
+    const filteredData = this.rawData.filter((item: any) =>
+      item.month_year?.toLowerCase().includes(term)
+    );
+
+    this.updateChart(filteredData); // Updates the chart with the newly filtered data.
+  }
+
+  // Resets the filter input and displays all original data on the chart.
+  resetFilter() {
+    this.filterMonthYear = ''; // Clears the filter input field.
+    this.updateChart(this.rawData); // Resets the chart to show all raw data.
+  }
+
+  // Configures and renders the Chart.js bar graph using the provided data.
+  updateChart(data: any[]) {
+    const labels = data.map(item => item.month_year || 'Unknown'); // Extracts 'month_year' strings for X-axis labels.
+    const values = data.map(item => item.unique_users || 0); // Extracts 'unique_users' counts for Y-axis values.
+
+    // Define the Chart.js configuration for a bar chart.
+    const config: ChartConfiguration<'bar'> = {
+        type: 'bar', // Specifies the chart type as a bar graph.
+        data: {
+          labels, // X-axis labels (e.g., "2023-01").
+          datasets: [{
+            label: 'Number of Unique Users', // Label for this dataset in the chart legend.
+            data: values, // Data points for the bars (number of unique users).
+            backgroundColor: 'rgba(75, 192, 192, 0.6)', // Fill color of the bars.
+            borderColor: 'rgba(75, 192, 192, 1)', // Border color of the bars.
+            borderWidth: 1 // Width of the bar borders.
+          }]
+        },
+        options: {
+          responsive: true, // Makes the chart automatically adjust to its container's size.
+          aspectRatio: 2,   // Sets the chart's aspect ratio (width divided by height).
+          scales: {
+            x: {
+              title: {
+                display: true,
+                text: 'Dates', // Title for the X-axis.
+                color: 'black' // Color of the X-axis title.
+              },
+              ticks: {
+                color: 'black' // Color of the X-axis tick labels.
+              }
+            },
+            y: {
+              title: {
+                display: true,
+                text: 'Number of Unique Users', // Title for the Y-axis.
+                color: 'black' // Color of the Y-axis title.
+              },
+              ticks: {
+                color: 'black' // Color of the Y-axis tick labels.
+              },
+              beginAtZero: true // Ensures the Y-axis scale starts at 0.
+            },
+          },
+          plugins: {
+            legend: {
+              labels: {
+                color: 'black' // Sets the color of the legend labels.
+              }
+            }
+          }
+        }
+      };
+
+      const canvas = document.getElementById('MyChart7') as HTMLCanvasElement; // Get the canvas element by its ID for rendering the chart.
+      if (canvas) {
+        if (this.chart) {
+          this.chart.destroy(); // Destroys any existing Chart.js instance to prevent memory leaks and overlaps.
+        }
+        this.chart = new Chart(canvas, config); // Creates a new Chart.js instance on the canvas with the defined configuration.
+      }
+  }
+}

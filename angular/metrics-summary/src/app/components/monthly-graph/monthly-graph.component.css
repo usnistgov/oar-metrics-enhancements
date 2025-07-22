@@ -1,0 +1,21 @@
+/* Styles for the container holding the chart. */
+.chart-container {
+  width: 100%;       /* Makes the chart container take full width. */
+  height: 500px;     /* Sets a fixed height for the chart area. */
+  position: relative; /* Essential for Chart.js responsiveness within a container. */
+  margin-bottom: 10px;
+}
+
+/* Styles for the container holding the filter input and buttons. */
+.filter-container {
+  display: flex;       /* Uses flexbox for horizontal alignment. */
+  align-items: center; /* Vertically centers items within the flex container. */
+  gap: 8px;            /* Adds space between flex items. */
+  margin-bottom: 16px;
+}
+
+/* Styles for the search input field. */
+.search-input {
+  width: 250px;
+  font-size: 12px;
+}

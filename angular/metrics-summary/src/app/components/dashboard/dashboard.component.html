@@ -1,0 +1,65 @@
+<!-- Title with border -->
+<div class="title-box">
+    <!-- Adding NIST Logo -->
+    <div class="title-box-logo">
+        <img src="nistlogowhite.png">
+        <h5 style="float: right;">Data<br>Summary</h5>
+        <div style="clear: both;"></div>
+    </div>
+    <!-- Fix Formatting -->
+    <div class="title-box-center">
+        <h1>Public Data Repository</h1>
+    </div>
+    <div style="clear: both;"></div>
+    <h3>Data Usage Metrics</h3>
+</div>
+
+<!-- Container for the top left, middle, and right boxes -->
+<div class="top-row">
+    <!-- left box -->
+    <div class="box">
+        <h2>Monthly Download Sizes</h2>
+        <app-monthly-graph></app-monthly-graph>
+    </div>
+
+    <!-- middle box -->
+    <div class="box">
+        <h3>Current Most Popular Datasets</h3>
+        <app-most-popular></app-most-popular>
+    </div>
+
+    <!-- right box -->
+    <div class="box">
+        <h4>Current Most Popular Science Domains</h4>
+        <app-popular-science-domains></app-popular-science-domains>
+    </div>
+</div>
+
+<!-- Container for the bottom left and right boxes -->
+<div class="bottom-row">
+    <!-- left box -->
+    <div class="box">
+        <h2 class="latest-download">Latest Download</h2>
+        <app-current-date></app-current-date>
+        <div style="clear:both;"></div>
+        <app-latest-downloads></app-latest-downloads>
+    </div>
+
+    <!-- right box -->
+    <div class="box right-box">
+        <div class="box">
+            <h2>Monthly Number of Downloads</h2>
+            <!-- <app-daily-graph></app-daily-graph> -->
+            <app-monthly-downloads></app-monthly-downloads>
+        </div>
+        <div class="box">
+            <h2>Unique Users per Month</h2>
+            <app-monthly-users></app-monthly-users>
+        </div>
+    </div>
+</div>
+
+<div class="bottom">
+    <app-datacite-test></app-datacite-test>
+    <img src="nistbottombar.png">
+</div>
