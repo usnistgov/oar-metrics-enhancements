@@ -1,0 +1,18 @@
+services:
+  openwebui:
+    image: ghcr.io/open-webui/open-webui:0.6.15
+    volumes:
+      - ./data:/app/backend/data
+    environment:
+      - ENV=dev
+      - OFFLINE_MODE=False
+      - WEBUI_AUTH=False
+      - WEBUI_URL=http://localhost:50000
+      - ENABLE_OLLAMA_API=False
+      - ENABLE_OPENAI_API=True
+      - OPENAI_API_BASE_URL=${RCHAT_URL:-}/api
+      - OPENAI_API_KEY=${RCHAT_API_KEY:-no-key}
+      - ENABLE_EVALUATION_ARENA_MODELS=False
+      - ENABLE_COMMUNITY_SHARING=False
+    ports:
+      - "50000:8080"
