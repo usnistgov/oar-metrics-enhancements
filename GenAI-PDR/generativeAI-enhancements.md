@@ -9,28 +9,10 @@ Open up terminal and make sure you're in the right directory that you want to cl
 git clone https://github.com/usnistgov/oar-metrics-enhancements.git
 ```
 
-## Switching Branches
-
 Now that you have it cloned, navigate to the folder by typing:
 
 ```bash
 cd oar-metrics-enhancements
-```
-
-Then switch branches with:
-
-```bash
-git checkout GenAI-PDR --
-```
-
-You can check which branch you are in by typing:
-
-```bash
-git checkout
-```
-or
-```bash
-git branch
 ```
 
 ## Setting Up Personal Chat
