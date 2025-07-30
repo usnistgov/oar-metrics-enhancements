@@ -13,33 +13,15 @@ Open up terminal and make sure you're in the right directory that you want to cl
 git clone https://github.com/usnistgov/oar-metrics-enhancements.git
 ```
 
-## Switching Branches
-
 Now that you have it cloned, navigate to the folder by typing:
 
 ```bash
 cd oar-metrics-enhancements
 ```
 
-Then switch branches with:
-
-```bash
-git checkout metrics-summary
-```
-
-You can check which branch you are in by typing:
-
-```bash
-git checkout
-```
-or
-```bash
-git branch
-```
-
 ## Running Program
 
-Now that you are in the right branch, move to the angular folder:
+Move to the angular folder:
 
 ```bash
 cd angular/metrics-summary

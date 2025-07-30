@@ -1,0 +1,32 @@
+[[options][options.png]]
+
+** Overview
+
+[[https://github.com/karthink/gptel][gptel]] can provide access to the rchat.nist.gov API from within the [[https://www.gnu.org/software/emacs/][Emacs]] text editor. You may be interested in trying the tool if you want to:
+
+- choose whether to add files from your file system *or* in-memory, unsaved buffers to your context.
+- manually inspect (and modify) the full context that you are about to send along with your prompt
+- persist chats to your local filesystem and edit/resume them as desired
+
+** Installation
+
+Release version: =M-x package-install= =⏎ gptel= in Emacs.
+
+** Configuration
+
+#+BEGIN_SRC emacs-lisp
+(require 'gptel)
+(setq gptel-model "Llama-4-Maverick-17B-128E-Instruct-FP8"
+      gptel-backend
+      (gptel-make-openai "RChat"
+        :host "rchat.nist.gov"
+        :endpoint "/api/chat/completions"
+        :key rchat-api-key ;; set elsewhere, or read from env
+        :models '("Llama-4-Maverick-17B-128E-Instruct-FP8")))
+#+END_SRC	
+
+** Usage
+To use gptel, simply run the command =M-x gptel=, type your prompt, and either press =C-c C-c= to send, or press =C-u C-c RET= to bring up the menu.
+
+[[chat_example][chat_example.png]]
+

@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "count": {
+      "command": ".venv/bin/python3",
+      "args": ["count.py"]
+    },
+    "calculator": {
+      "command": ".venv/bin/python3",
+      "args": ["calculator.py"]
+    },
+    "access-info": {
+      "command": ".venv/bin/python3",
+      "args": ["access-info.py"]
+    }
+   }
+}

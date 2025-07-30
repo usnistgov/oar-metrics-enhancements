@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "randint": {
+      "command": ".venv/bin/python3",
+      "args": ["randint.py"]
+    },
+    "calculator": {
+      "command": ".venv/bin/python3",
+      "args": ["calculator.py"]
+    },
+    "scikit-learn": {
+      "command": ".venv/bin/python3",
+      "args": ["scikit-learn.py"]
+    },
+    "csv-file-server": {
+      "command": ".venv/bin/python3",
+      "args": ["csv-fs.py"]
+    }
+  }
+}
