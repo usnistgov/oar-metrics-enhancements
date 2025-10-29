@@ -1,4 +1,4 @@
-fastmcp==2.9.2
+fastmcp==2.13.0
 httpx==0.28.1
 pandas==2.3.0
 scikit-learn==1.7.0
